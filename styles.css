@@ -3019,3 +3019,35 @@ h3{font-size:26px;font-weight:650}
     flex:0 0 auto;
   }
 }
+
+/* Regional brand mark — footer (18.12.2026). */
+.footer{position:relative}
+.footer-regional-mark{
+  display:block;
+  width:82px;
+  height:auto;
+  align-self:center;
+  margin:20px auto 0;
+}
+/* Use the free right-hand part of the footer on medium desktop screens. */
+@media (min-width:981px) and (max-width:1439px){
+  .footer-wrap{position:relative}
+  .footer-regional-mark{
+    position:absolute;
+    right:0;
+    bottom:0;
+    width:76px;
+    margin:0;
+  }
+}
+/* Wide screens: centre in the gutter to the right of the existing content. */
+@media (min-width:1440px){
+  .footer-regional-mark{
+    position:absolute;
+    right:calc((100% - 1180px)/4 - 55px);
+    top:50%;
+    transform:translateY(-50%);
+    width:110px;
+    margin:0;
+  }
+}
